@@ -10,14 +10,14 @@ BUCKET = "nani2"
 SOURCE_FILE = "mk.csv"
 
 default_args = {
-    "start_date" (2026,4,30).
+    "start_date" (2025,4,30).
 }
 with DAG(
     dag_id="gcs_to_bq_schedule",
     schedule_interval="@daily",
     catchup=False,
     default_args=default_args,
-) as dag:
+) as dag:git
 
     load_data = GCSToBigQueryOperator(
         task_id="load_gcs_to_bq",
